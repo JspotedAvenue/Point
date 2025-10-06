@@ -1,0 +1,22 @@
+#include<iostream>
+#include "Point.h"
+using namespace std;
+
+int main()
+{
+	Point a(1, 2), b(3, 4);
+
+	Point d = a + b;
+	Point d1 = a.operator+(b);
+	/*d.Print();
+	d1.Print();*/
+
+
+	d1 = a * b;
+	d1.Print();
+	Point d2 = a - b;
+	d2.Print();
+	Point d3 = a / b;
+	d3.Print();
+
+}
