@@ -19,4 +19,38 @@ int main()
 	Point d3 = a / b;
 	d3.Print();
 
+	d1 = a + 10;
+	d1.Print();
+
+
+	if (a > b)
+	{
+		cout << "a>b\n";
+	}
+
+	else if (a < b)
+	{
+		cout << "a<b\n";
+	}
+
+	else if (a == b)
+	{
+		cout << "a==b\n";
+	}
+
+	else if (a != b)
+	{
+		cout << "a!=b\n";
+	}
+   
+	else if (a >= b)
+	{
+		cout << "a>=b\n";
+	}
+	
+	else if (a <= b)
+	{
+		cout << "a<=b\n";
+	}
+
 }

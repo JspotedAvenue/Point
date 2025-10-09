@@ -18,5 +18,13 @@ public:// интерфейс класса, прототипы методов
 	 Point operator-(Point& b);
 	 Point operator/(Point& b);
 	 
+	 Point operator+(int a);
+	 bool operator>(Point& b);
+	 bool operator<(Point& b);
+	 bool operator==(Point& b);
+	 bool operator!=(Point& b);
+	 bool operator>=(Point& b);
+	 bool operator<=(Point& b);
+
 };
 

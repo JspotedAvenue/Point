@@ -63,4 +63,63 @@ Point Point::operator/(Point& b)
 	return res;
 }
 
+Point Point::operator+(int a)
+{
+	return Point(x+y,y+a);
+}
+
+bool Point::operator>(Point& b)
+{
+	if (x > b.x && y > b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator<(Point& b)
+{
+	if (x < b.x && y < b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator==(Point& b)
+{
+	if (x == b.x && y == b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator!=(Point& b)
+{
+	if (x != b.x && y != b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator>=(Point& b)
+{
+	if (x >= b.x && y >= b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator<=(Point& b)
+{
+	if (x <= b.x && y <= b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
 int Point::count = 0; // начальная инициализация статик поля
