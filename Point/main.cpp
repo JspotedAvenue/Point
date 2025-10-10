@@ -6,7 +6,7 @@ int main()
 {
 	Point a(1, 2), b(3, 4);
 
-	Point d = a + b;
+	/*Point d = a + b;*/
 	Point d1 = a.operator+(b);
 	/*d.Print();
 	d1.Print();*/
@@ -52,5 +52,14 @@ int main()
 	{
 		cout << "a<=b\n";
 	}
+
+	Point c = ++a;
+	c.Print();
+	a.Print();
+
+
+	Point d = --a;
+	d.Print();
+	a.Print();
 
 }
